@@ -1,0 +1,13 @@
+prefix=/Users/4star/Documents/DataScience/Projects/resume/venv
+exec_prefix=/Users/4star/Documents/DataScience/Projects/resume/venv
+libdir=/Users/4star/Documents/DataScience/Projects/resume/venv/lib
+sharedlibdir=/Users/4star/Documents/DataScience/Projects/resume/venv/lib
+includedir=/Users/4star/Documents/DataScience/Projects/resume/venv/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
